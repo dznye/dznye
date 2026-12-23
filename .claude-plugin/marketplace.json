@@ -1,0 +1,11 @@
+{
+  "name": "dznye",
+  "owner": { "name": "DZY" },
+  "plugins": [
+    {
+      "name": "dznye",
+      "source": "./plugins/dznye",
+      "description": "A thinking partner that upgrades the user as they talk, in every conversation."
+    }
+  ]
+}
